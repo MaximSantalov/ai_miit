@@ -1,0 +1,37 @@
+{
+  "developer": "Иванов А.С.",
+  "technologist": "Смирнова Е.В.",
+  "github": "",
+  "templates": {
+    "load": {
+      "title": "Хранимая процедура загрузки",
+      "model_sections": ["purpose", "logic"],
+      "blocks": [
+        {"id": "params", "title": "Входные параметры", "source": "code"},
+        {"id": "logic", "title": "Описание логики", "source": "model"},
+        {"id": "errors", "title": "Обработка ошибок", "source": "code"},
+        {"id": "tables", "title": "Используемые таблицы", "source": "code", "which": "all"}
+      ]
+    },
+    "unload": {
+      "title": "Хранимая процедура выгрузки",
+      "model_sections": ["purpose", "logic"],
+      "blocks": [
+        {"id": "params", "title": "Входные параметры", "source": "code"},
+        {"id": "logic", "title": "Описание логики", "source": "model"},
+        {"id": "errors", "title": "Обработка ошибок", "source": "code"},
+        {"id": "tables", "title": "Используемые таблицы", "source": "code", "which": "all"},
+        {"id": "output", "title": "Выходные данные", "source": "code"}
+      ]
+    },
+    "log_control": {
+      "title": "Функция логического контроля",
+      "model_sections": ["purpose", "log_control"],
+      "blocks": [
+        {"id": "log_control", "title": "Описание логического контроля", "source": "model"},
+        {"id": "tables", "title": "Заполнение системной таблицы", "source": "code", "which": "insert"},
+        {"id": "call_example", "title": "Пример вызова", "source": "code"}
+      ]
+    }
+  }
+}
