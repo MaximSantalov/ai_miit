@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дубль · Студия рилсмейкера</title><link rel="stylesheet" href="/style.css"><script defer src="/studio.js"></script></head>
+<body><header><div class="brand"><i aria-hidden="true">▰</i> Дубль<span> / </span><small>Студия рилсмейкера</small></div><nav class="studionav" aria-label="Разделы"><a href="/" aria-current="page">Студия</a><a href="/dashboard">Статистика</a></nav></header>
+<main><div class="heading"><div><p class="eyebrow">И5 &nbsp; / &nbsp; РЕЖИССЁРСКИЙ СТОЛ</p><h1>Сценарная студия</h1></div><button id="new" class="primary">＋ Новый сценарий</button></div>
+<div class="layout"><aside class="library card"><div class="section"><h2>Библиотека <span id="count"></span></h2></div>
+<label class="filter">Найти сценарий<input type="search" id="search" placeholder="Поиск по названию"></label>
+<div id="items" class="items"></div><button id="batch" class="batch">Создать пакет из 10 постов</button><small id="job" role="status"></small></aside>
+<section class="card sheet" aria-label="Сценарий"><div id="workspace"></div>
+<form id="revision"><label for="command">Реплика агенту</label><div class="inputrow"><input id="command" required maxlength="1200" placeholder="Например, сделай короче"><button title="Отправить правку" aria-label="Отправить правку" class="primary">↑</button></div>
+<small id="mode"></small></form></section>
+<aside id="inspector" aria-label="Просмотр и проверка"></aside></div>
+<p role="status" id="notice"></p></main>
+<dialog id="dialog"><form id="brief"><div class="dialoghead"><h2>Новый сценарий</h2><button type="button" class="close" aria-label="Закрыть">×</button></div>
+<label>Продукт<input id="productName" maxlength="1200" required></label><label>Описание продукта<textarea id="description" rows="2" maxlength="1200" required></textarea></label>
+<label>Аудитория<input id="audience" maxlength="1200" required></label>
+<label>Исходный материал<select id="post"></select></label><label id="customLabel" hidden>Тема или текст поста<textarea id="custom" rows="4" maxlength="6000"></textarea></label>
+<p id="sourcePreview"></p><label>Длительность, сек<input type="number" id="duration" min="20" max="45" value="30" required></label>
+<p id="briefError" role="status"></p><button class="primary">Создать сценарий</button></form></dialog></body></html>
+
