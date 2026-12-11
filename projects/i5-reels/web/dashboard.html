@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Работа модели · Дубль</title><link rel="stylesheet" href="/style.css"><script defer src="/dashboard.js"></script>
+</head><body>
+<header><div class="brand"><i aria-hidden="true">▰</i> Дубль<span> / </span><small>Студия рилсмейкера</small></div>
+<nav class="studionav" aria-label="Разделы"><a href="/">Студия</a><a href="/dashboard" aria-current="page">Статистика</a></nav></header>
+<main class="dashboard">
+  <div class="heading"><div><p class="eyebrow">СТАТИСТИКА ЗА ВСЁ ВРЕМЯ</p><h1>Работа модели</h1></div>
+  <div class="refresh"><small id="fresh" role="status">Загрузка…</small><button type="button" id="reload">Обновить</button></div></div>
+  <section class="metrics" aria-label="Сводные показатели">
+    <article class="card"><h2>Вызовы модели</h2><strong id="calls">—</strong><small id="errors"></small></article>
+    <article class="card"><h2>Расход токенов</h2><strong id="tokens">—</strong><small id="coverage"></small></article>
+    <article class="card"><h2>Время ответа</h2><strong id="latency">—</strong><small>В среднем по замерам</small></article>
+    <article class="card"><h2>Суммарное время</h2><strong id="elapsed">—</strong><small>Ожидание ответов прокси</small></article>
+  </section>
+  <section class="card panel"><div class="panelhead"><div><h2>Запросы к модели</h2><small>Последние 100 вызовов · прочерк означает, что измерения нет</small></div></div>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Таблица запросов"><table><thead><tr>
+    <th>Сценарий</th><th>Вызов</th><th>Статус</th><th>Время</th><th>Вход</th><th>Выход</th><th>Всего</th><th>События</th>
+    </tr></thead><tbody id="requests"></tbody></table></div>
+  </section>
+  <section class="card panel" id="journal"><div class="panelhead"><div><h2>Журнал студии</h2><small id="scope">Последние 150 событий</small></div>
+  <button type="button" id="reset" hidden>Все события</button></div>
+  <ol id="events"></ol></section>
+</main></body></html>
